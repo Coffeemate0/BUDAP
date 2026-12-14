@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Budget</string>
+    <string name="widget_description">My Budget balance and quick expense widget</string>
+</resources>
